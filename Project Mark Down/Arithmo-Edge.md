@@ -9,18 +9,18 @@
 <h1>⚡ ARITHMO EDGE</h1>
 <h4>REAL-TIME ELO COMPETITIVE OLYMPIAD MATHEMATICS ECOSYSTEM • V10.0</h4>
 
+<br>
+
+<br>
+
 <p align="center">
-  <a href="[https://rayaantasnim.github.io/Arithmo-Edge/](https://rayaantasnim.github.io/Arithmo-Edge/)">
-    <img src="[https://img.shields.io/badge/LIVE_PORTAL-ARITHMO_EDGE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/LIVE_PORTAL-ARITHMO_EDGE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)" alt="Live Portal" />
-  </a>
-  <a href="[https://github.com/Arithmo-Edge](https://github.com/Arithmo-Edge)">
-    <img src="[https://img.shields.io/badge/ORG-OLYMPIAD_EDGE-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8](https://img.shields.io/badge/ORG-OLYMPIAD_EDGE-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8)" alt="Olympiad Edge" />
-  </a>
-  <img src="[https://img.shields.io/badge/ARCHITECTURE-14_FEDERATED_EDGE_SITES-059669?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/ARCHITECTURE-14_FEDERATED_EDGE_SITES-059669?style=for-the-badge&logo=cloudflare&logoColor=white)" alt="14 Federated Edge Sites" />
-  <img src="[https://img.shields.io/badge/AI_CORE-42_HYBRID_ENGINES-7c3aed?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/AI_CORE-42_HYBRID_ENGINES-7c3aed?style=for-the-badge&logo=googlegemini&logoColor=white)" alt="42 Hybrid AI Engines" />
-  <img src="[https://img.shields.io/badge/RATING_MATRIX-10_ELOS_%7C_60_TIERS-2563eb?style=for-the-badge&logo=lichess&logoColor=white](https://img.shields.io/badge/RATING_MATRIX-10_ELOS_%7C_60_TIERS-2563eb?style=for-the-badge&logo=lichess&logoColor=white)" alt="10 Core ELOs and 60 Rank Tiers" />
-  <img src="[https://img.shields.io/badge/SECURITY-QPRT--4_%26_MBTS_SHIELD-e11d48?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/SECURITY-QPRT--4_%26_MBTS_SHIELD-e11d48?style=for-the-badge&logo=shield&logoColor=white)" alt="QPRT-4 and MBTS Shield" />
-  <img src="[https://img.shields.io/badge/FAIR_PLAY-ZERO_PAY--TO--WIN-d97706?style=for-the-badge&logo=checkmarx&logoColor=white](https://img.shields.io/badge/FAIR_PLAY-ZERO_PAY--TO--WIN-d97706?style=for-the-badge&logo=checkmarx&logoColor=white)" alt="Zero Pay-to-Win" />
+<a href="https://rayaantasnim.github.io/Arithmo-Edge/"><img src="https://img.shields.io/badge/LIVE_PORTAL-ARITHMO_EDGE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portal"></a>
+<a href="https://github.com/Arithmo-Edge"><img src="https://img.shields.io/badge/ORG-OLYMPIAD_EDGE-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Olympiad Edge"></a>
+<img src="https://img.shields.io/badge/ARCHITECTURE-14_FEDERATED_EDGE_SITES-059669?style=for-the-badge&logo=cloudflare&logoColor=white" alt="14 Federated Edge Sites">
+<img src="https://img.shields.io/badge/AI_CORE-42_HYBRID_ENGINES-7c3aed?style=for-the-badge&logo=googlegemini&logoColor=white" alt="42 Hybrid AI Engines">
+<img src="https://img.shields.io/badge/RATING_MATRIX-10_ELOS_|_60_TIERS-2563eb?style=for-the-badge&logo=lichess&logoColor=white" alt="10 ELOs and 60 Tiers">
+<img src="https://img.shields.io/badge/SECURITY-QPRT--4_%26_MBTS_SHIELD-e11d48?style=for-the-badge&logo=cloudflare&logoColor=white" alt="QPRT-4 and MBTS Shield">
+<img src="https://img.shields.io/badge/FAIR_PLAY-ZERO_PAY--TO--WIN-d97706?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Zero Pay To Win">
 </p>
 
 <br />
